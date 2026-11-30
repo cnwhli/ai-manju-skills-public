@@ -6,6 +6,11 @@
 - 脚本 `scripts/edge_ws_tts.py`（websockets 版）：解决 aiohttp WS 握手被出口代理剥 Connection 头的问题。用法：`edge_ws_tts.py <音色> <文本> <输出.mp3> [语速] [音调]`。
 - 注意：脚本依赖 edge-tts 库与系统证书包，运行环境见脚本头部注释。
 
+## Concat 自带 studio voice（0.2.13 快了 7 倍，但不接我们的活）
+
+- 0.2.13 把 Concat 内置的 studio voice 提速：88 个词朗读从 74.5 秒降到 10.6 秒（苹果芯片 Mac 实测，7 倍）；TTS 现在是停靠栏里的一个面板，在关键帧旁边。
+- **界限**：快归快，中文对白、旁白一律不走它。我们的配音标准是 Edge 免费 TTS（云健、云希、晓晓，逐句录、逐句转写验），因为只有这条线验过大陆普通话、没有台湾腔；Concat 的 studio voice 没有验过中文口音，不能信。studio voice 只配用来做英文草稿、快速试听，成片配音永远走 Edge。
+
 ## 分声表
 
 详见 `references/casting.md`。核心：
