@@ -1,0 +1,7 @@
+id,asset_name,character,category,setting,status,file_id,source,notes
+1,女主角定妆 v2,林晓,角色,现代都市,已锁定,media-generation-linxiao-ref-v2-0-example.webp,设计稿,28 岁，齐肩短发，左眉一颗小痣；米色风衣是标志
+2,女主角日常服 v1,林晓,服装,现代都市日常,已锁定,media-generation-linxiao-daily-v1-0-example.webp,设计稿,米色风衣、白色衬衫、牛仔裤、白球鞋
+3,女主角职业装 v1,林晓,服装,现代都市职场,已确认,media-generation-linxiao-office-v1-0-example.webp,设计稿,深灰西装套装、银色细项链、黑皮鞋
+4,男主角定妆 v1,陈默,角色,现代都市,已锁定,media-generation-chenmo-ref-v1-0-example.webp,设计稿,32 岁，黑框眼镜，习惯穿深色夹克
+5,老式自行车,共用,道具,现代都市,已锁定,media-generation-bicycle-vintage-v1-0-example.webp,实物照片,墨绿色，车筐，前灯圆形，女主角专用
+6,八路军士兵定妆 v14,共用,服装,1937-1948 战场,已锁定,media-generation-example.webp,真实军装实物图,历史题材示例行：灰帽与军装同色；徽下竖一列两钮扣；左袖平贴蓝底布片臂章；无旗

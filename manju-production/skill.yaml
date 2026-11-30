@@ -1,0 +1,5 @@
+name: manju-production
+title: 漫剧制作流水线——从剧本到画布，七个阶段一次走完
+description: 按流水线做连续漫剧、短剧时用：从剧本、定妆、提示词、配音、拼片、验片到画布，七个阶段一次走完；只做单条视频、单张图片、单句配音时不要用这个 skill，改读对应阶段的文档。
+category: Creation
+include_in_prompt: false

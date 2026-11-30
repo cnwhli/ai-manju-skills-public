@@ -1,0 +1,1 @@
+{"name":"ai-manju-skills","owner":{"name":"cnwhli"},"plugins":[{"description":"AI 漫剧、短剧连续制作 skill：剧本、定妆、提示词、配音、拼片、验片、画布，七个阶段一次走完。","name":"manju-production","skills":["./manju-production"],"source":"./"}]}
