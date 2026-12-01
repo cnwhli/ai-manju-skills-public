@@ -8,6 +8,8 @@ license: MIT
 
 Muse 单条视频做得好，连续的漫剧做不了——缺的是连续性管理。这个 skill 就是管连续性的：七个阶段，一条线走完。历史题材只是其中一类，通用方法加领域示例，换题材只换 references 里的领域包。
 
+v1.1（2026-12-01）：并入 OpenMicroDrama 11 步成片工作流的可用部分（系列圣经、定景主图、关键帧先行、接缝处理、静音验片）与第 12 集实测新偏见 ㊱–㊼；借鉴评估见 references/borrowed-from-openmicrodrama.md。
+
 ## 流水线总图
 
 按顺序走，不要跳阶段；前一阶段的产出是后一阶段的输入。
@@ -30,7 +32,7 @@ Muse 单条视频做得好，连续的漫剧做不了——缺的是连续性管
 |---|---|---|
 | 写剧本 | references/01-drama-script/stage-guide.md | references/01-drama-script/references/ 下的台词规则、主题线、历史改编示例 |
 | 建定妆、登记资产 | references/02-character-assets/stage-guide.md | references/02-character-assets/references/ 下的登记方法、复查与 stale、历史军服示例 |
-| 写提示词、生成视频 | references/03-video-prompt/stage-guide.md | references/03-video-prompt/references/ 下的六段式模板、偏见清单 ①–㉚、镜头包模板 |
+| 写提示词、生成视频 | references/03-video-prompt/stage-guide.md | references/03-video-prompt/references/ 下的六段式模板、偏见清单 ①–㊼、镜头包模板 |
 | 配音 | references/04-dubbing-edge-tts/stage-guide.md | references/04-dubbing-edge-tts/references/ 下的分声表、验证规则；脚本在 scripts/ |
 | 拼片 | references/05-assembly-ffmpeg/stage-guide.md | references/05-assembly-ffmpeg/references/ 下的组装方法、抖音规格；脚本在 scripts/ |
 | 验片 | references/06-frame-review/stage-guide.md | references/06-frame-review/references/ 下的缺陷分类表；脚本在 scripts/ |

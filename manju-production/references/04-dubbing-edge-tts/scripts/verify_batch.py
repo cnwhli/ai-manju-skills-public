@@ -16,6 +16,7 @@
 标 HOMOPHONE 的仍建议人工抽听重点句。
 
 依赖：faster-whisper（tiny 模型）。没有装时提示安装方法后退出。
+音频解码走 ffmpeg→numpy，不走 faster-whisper 内置的 av 解码（本机 PyAV 版本不接受 metadata_errors 参数，2026-12-01 实测报错）。
 """
 import argparse
 import json
@@ -24,6 +25,8 @@ import subprocess
 import sys
 import unicodedata
 from pathlib import Path
+
+import numpy as np
 
 try:
     from faster_whisper import WhisperModel
@@ -72,13 +75,14 @@ def main():
         if not path.exists():
             print(f"{name}\tMISSING\t文件不存在")
             continue
-        # 解码成 wav 再送模型（直接传 mp3 有时会失败）
-        wav = str(path) + ".tmp.wav"
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(path), wav],
-                       check=True)
-        segments, _ = model.transcribe(wav, language="zh")
+        # 直接传文件路径会走 faster-whisper 内置的 av 解码，本机 PyAV 版本不兼容
+        # （av.open 不接受 metadata_errors 参数）；改走 ffmpeg 解码成 numpy 数组。
+        pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path),
+                              "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                             check=True, capture_output=True).stdout
+        audio = np.frombuffer(pcm, dtype=np.int16).astype(np.float32) / 32768.0
+        segments, _ = model.transcribe(audio, language="zh")
         heard = "".join(s.text for s in segments)
-        Path(wav).unlink(missing_ok=True)
 
         if has_english(heard):
             print(f"{name}\tENGLISH\t转写含英文：{heard.strip()[:60]}")
